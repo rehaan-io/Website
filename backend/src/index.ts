@@ -18,6 +18,7 @@ app.use(express.json());
 const allowedOrigins = [
   process.env.FRONTEND_URL || 'http://localhost:5173',
   'https://sri-vasavi-dental.vercel.app', // Vercel production url template
+  'https://fabulous-sable-67f34d.netlify.app', // Netlify production URL
 ];
 
 app.use(cors({

@@ -1,4 +1,4 @@
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+const API_BASE_URL = 'https://dental-995m.onrender.com/api';
 
 // Helper to construct headers
 const getHeaders = (isJson = true) => {
